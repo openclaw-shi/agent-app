@@ -1,0 +1,22 @@
+{
+  "name": "agent-app",
+  "version": "1.0.0",
+  "description": "A simple Claude Code-like agent built with the Claude Agent SDK",
+  "main": "dist/agent.js",
+  "scripts": {
+    "start": "ts-node src/agent.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
